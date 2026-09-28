@@ -28,7 +28,8 @@ Download: [Modrinth](https://modrinth.com/mod/immersively-vibed-portals)
 | Global portals (world wrapping, dimension stacks) | Rendering works, tested; the commands are untested |
 | Clouds in portal views | Works, tested |
 | OpenGL and Vulkan backends | Both work, tested |
-| Sodium / Iris | **Not supported** (the mod refuses to load with them) |
+| Sodium | Works, tested |
+| Iris shaders | Experimental: works with a minimal test pack; not yet tested with big packs |
 | End portals, portal wand, portal helper, command stick, custom portal generation | Ported, **untested** |
 
 ## Credits

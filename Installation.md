@@ -18,7 +18,7 @@ DimLib and Cloth Config are bundled in the jar; you don't need to install them.
 
 ## Incompatible mods
 The mod refuses to load together with these (declared in `fabric.mod.json`):
-- **Sodium** and **Iris** (support is planned)
+
 - OptiFabric, Canvas, Cardboard, ResolutionControl, VMP, Gravity API, ViaFabric (1.19), Pehkui older than 3.4.1
 
 ## Upgrading from Immersive Portals 1.21.1
