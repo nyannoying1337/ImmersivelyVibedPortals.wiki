@@ -16,6 +16,6 @@ Ported and compiling, but not tested in game yet: the portal wand, the portal he
 custom portal generation (datapacks), dimension stack settings when creating a world, most `/portal` commands.
 
 ## Harmless log messages
-- `Chunk loading failure` messages from the chunk ticket system can appear in 6.1.0-beta.3 and older (false alarms, fixed for the next version).
+- `Chunk loading failure` messages from the chunk ticket system can appear in 6.1.0-beta.3 and older (false alarms, fixed in 6.1.0-beta.4).
 
 If you hit something not listed here, see [[Reporting Bugs]].
