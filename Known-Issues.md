@@ -4,7 +4,7 @@ This is beta software. Besides the list below, expect bugs anywhere.
 
 ## Sodium and Iris
 - **Sodium** (0.9.2+) is supported and tested.
-- **Iris** (1.11.6+) is supported. **Shaderpacks are experimental**: tested only with a minimal test pack so far.
+- **Iris** (1.11.6+) is supported. **Shaderpacks are experimental**: tested with Complementary Reimagined r5.9.3 and BSL v10.1.8 in the automated visual test (portal views, mirrors, entities crossing portals), not in real gameplay yet.
   Programs a shaderpack doesn't have use Iris' own fallback shaders, which are not clipped at portals.
   Shaderpacks need the OpenGL graphics backend (an Iris requirement).
   Performance with heavy shaderpacks can be low, because every visible portal runs the pack once more.
