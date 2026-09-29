@@ -8,12 +8,10 @@ This is beta software. Besides the list below, expect bugs anywhere.
   Shaderpacks need the OpenGL graphics backend (an Iris requirement).
   Performance with heavy shaderpacks can be low, because every visible portal runs the pack once more.
 
-## Not supported yet
-- **Leashes** of entities crossing a portal are not cut at the portal plane.
-
 ## Untested
-Ported and compiling, but not tested in game yet: the portal wand, the portal helper, the command stick,
-custom portal generation (datapacks), dimension stack settings when creating a world, most `/portal` commands.
+Ported and compiling, but not tested in game yet: dimension stack settings when creating a world,
+most `/portal` commands. (The portal wand, portal helper, command stick, breakable mirrors and custom portal
+generation from datapacks are covered by the automated feature test.)
 
 ## Harmless log messages
 - `Chunk loading failure` messages from the chunk ticket system can appear in 6.1.0-beta.3 and older (false alarms, fixed in 6.1.0-beta.4).
