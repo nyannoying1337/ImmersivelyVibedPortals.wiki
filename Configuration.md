@@ -2,6 +2,10 @@
 
 The config file is `config/immersive_portals.json`. With [Mod Menu](https://modrinth.com/mod/modmenu) installed you can edit it in game.
 
+With Sodium installed, the most used settings (preset, performance and visual options) are also in Sodium's Video
+Settings screen, on the "Immersively Vibed Portals" page (6.1.0-beta.12+); "All Settings..." there opens
+the full config screen.
+
 ## Presets (6.1.0-beta.10+)
 `preset` [balanced], at the top of the config screen, sets the options that cost the most performance at once:
 
