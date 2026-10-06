@@ -3,10 +3,9 @@
 This is beta software. Besides the list below, expect bugs anywhere.
 
 ## Open issues
-- **NVIDIA graphics cards with "Improved Transparency"** (Video Settings) turned on: the game can crash
-  ("Failed to find or load pipeline ... oit_depth_bounds ..." with Sodium, "Frame not in use" without), and terrain can go
-  missing around portals (whole areas not drawn, black or red portal surfaces). Turn **Improved Transparency off** for now.
-  Seen with an RTX 4090 on Vulkan; not reproduced on an Intel Arc card.
+- **Terrain missing around portals on an NVIDIA RTX 4090 (Vulkan, without Sodium)**: whole areas not drawn, black or red
+  portal surfaces. Reported once, with "Improved Transparency" on; not reproduced on an Intel Arc card. If you see this,
+  please report it with your `logs/latest.log` (see [[Reporting Bugs]]).
 
 ## Fixed in recent versions
 - **Crash** when clicking the *Dimension Stack* button on the create world screen (More tab) in 6.1.0-beta.4 and older (fixed in 6.1.0-beta.5).
@@ -14,6 +13,7 @@ This is beta software. Besides the list below, expect bugs anywhere.
 - **Dimension Stack screen** list cut off at the left edge with missing icons in 6.1.0-beta.5 and older (fixed in 6.1.0-beta.6).
 - **See-through terrain:** blocks placed into empty space (e.g. with `/fill`) could stay invisible while a portal to a far part of the same dimension was rendered, in 6.1.0-beta.4 to beta.6 (fixed in 6.1.0-beta.7).
 - **Missing terrain behind portals** when several portals in view lead to far-apart places of the same dimension (no terrain, or only a small patch), in 6.1.0-beta.7 and older (fixed in 6.1.0-beta.8).
+- **Crash with Sodium and "Improved Transparency"** when water or other translucent blocks are in view ("Failed to find or load pipeline ... oit_depth_bounds_sodium_terrain") in 6.1.0-beta.9 and older (fixed in 6.1.0-beta.10).
 - **No terrain in portal views of the dimension you just left** (with Sodium, depending on timing) in 6.1.0-beta.9 and older (fixed in 6.1.0-beta.10).
 - **Crash "Frame not in use"** after an error while rendering a portal view in 6.1.0-beta.9 and older (fixed in 6.1.0-beta.10; the error is only logged).
 - **Disconnect ("Network Protocol Error")** when changing dimension while looking at a portal, and a crash "Cannot wait on a fence" with Sodium/Iris right after changing dimension, in 6.1.0-beta.9 and older (fixed in 6.1.0-beta.10).
