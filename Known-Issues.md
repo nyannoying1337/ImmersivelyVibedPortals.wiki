@@ -13,7 +13,7 @@ This is beta software. Besides the list below, expect bugs anywhere.
 - **Dimension Stack screen** list cut off at the left edge with missing icons in 6.1.0-beta.5 and older (fixed in 6.1.0-beta.6).
 - **See-through terrain:** blocks placed into empty space (e.g. with `/fill`) could stay invisible while a portal to a far part of the same dimension was rendered, in 6.1.0-beta.4 to beta.6 (fixed in 6.1.0-beta.7).
 - **Missing terrain behind portals** when several portals in view lead to far-apart places of the same dimension (no terrain, or only a small patch), in 6.1.0-beta.7 and older (fixed in 6.1.0-beta.8).
-- **Crash with Sodium and "Improved Transparency"** when water or other translucent blocks are in view ("Failed to find or load pipeline ... oit_depth_bounds_sodium_terrain") in 6.1.0-beta.9 and older (fixed in 6.1.0-beta.10).
+- **Crash with Sodium and "Improved Transparency"** when water or other translucent blocks are in view ("Failed to find or load pipeline ... oit_depth_bounds_sodium_terrain") in 6.1.0-beta.10 and older (fixed in 6.1.0-beta.11).
 - **No terrain in portal views of the dimension you just left** (with Sodium, depending on timing) in 6.1.0-beta.9 and older (fixed in 6.1.0-beta.10).
 - **Crash "Frame not in use"** after an error while rendering a portal view in 6.1.0-beta.9 and older (fixed in 6.1.0-beta.10; the error is only logged).
 - **Disconnect ("Network Protocol Error")** when changing dimension while looking at a portal, and a crash "Cannot wait on a fence" with Sodium/Iris right after changing dimension, in 6.1.0-beta.9 and older (fixed in 6.1.0-beta.10).
